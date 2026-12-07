@@ -1,0 +1,8 @@
+# Keep source media byte-for-byte identical in Git - no conversion, no line-ending changes
+*.mp4 binary
+*.webm binary
+*.mov binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary

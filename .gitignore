@@ -1,0 +1,13 @@
+# dependencies & build output
+node_modules/
+dist/
+.vite/
+*.local
+
+# logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+*.lnk
+
+# NOTE: src/clips/ (original 3D animation uploads) IS committed unchanged - see .gitattributes

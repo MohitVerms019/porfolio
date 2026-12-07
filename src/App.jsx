@@ -117,7 +117,7 @@ export default function App() {
             <a className="btn ghost" href="#about">About Me</a>
           </div>
           <div className="hero-socials fade-up" style={{ animationDelay: '.7s' }}>
-            <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">GitHub</a>
+            <a href="https://github.com/MohitVerms019" target="_blank" rel="noreferrer" aria-label="GitHub">GitHub</a>
             <span aria-hidden="true">|</span>
             <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">LinkedIn</a>
             <span aria-hidden="true">|</span>
@@ -283,7 +283,7 @@ export default function App() {
             </p>
             <ul className="contact-list">
               <li>✉ <a href="mailto:mohit.schoolezy@gmail.com">mohit.schoolezy@gmail.com</a></li>
-              <li>◎ <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a></li>
+              <li>◎ <a href="https://github.com/MohitVerms019" target="_blank" rel="noreferrer">GitHub</a></li>
               <li>▣ <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a></li>
             </ul>
           </div>
